@@ -1,0 +1,19 @@
+/* common.css */
+
+body{
+    background:#f4f4f4;
+    color:#222;
+    font-family:
+    "Pretendard",
+    "Noto Sans KR",
+    sans-serif;
+  }
+  
+  .inner{
+    width:1400px;
+    margin:auto;
+  }
+  
+  section{
+    margin-bottom:40px;
+  }
